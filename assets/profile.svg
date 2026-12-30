@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="208" viewBox="0 0 1040 208" role="img" aria-labelledby="title desc">
+  <title id="title">Maximiliano Agustin Fernandez</title>
+  <desc id="desc">The 22 courses in Mi Carrera, linked by prerequisites. The highlighted path runs from introductory computing to web programming.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#101e35"/>
+      <stop offset=".6" stop-color="#102c42"/>
+      <stop offset="1" stop-color="#113c49"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#a5ccec" opacity=".17"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="grid"><rect x="335" width="705" height="208" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1040" height="208" rx="15" fill="url(#bg)"/>
+  <rect width="1040" height="208" rx="15" fill="url(#dots)" mask="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6" fill="#f6fbff">
+    <text x="42" y="92">Maximiliano Agustin</text>
+    <text x="42" y="145">Fernandez</text>
+  </g>
+  <!-- Edges from the degree plan in mi-carrera/js/plan.js. -->
+  <g fill="none" stroke="#6592ad" stroke-width="1.8">
+    <path d="M542 80 C576 80 576 96 610 96"/>
+    <path d="M542 80 C576 80 576 54 610 54"/>
+    <path d="M610 54 C647.5 54 647.5 32 685 32"/>
+    <path d="M610 96 C647.5 96 647.5 78 685 78"/>
+    <path d="M610 54 C647.5 54 647.5 78 685 78"/>
+    <path d="M685 125 C725.5 125 725.5 137 766 137"/>
+    <path d="M685 78 C725.5 78 725.5 93 766 93"/>
+    <path d="M610 158 C666 158 710 174 766 174"/>
+    <path d="M766 174 C807.5 174 807.5 113 849 113"/>
+    <path d="M766 93 C807.5 93 807.5 64 849 64"/>
+    <path d="M766 93 C807.5 93 807.5 155 849 155"/>
+    <path d="M766 174 C807.5 174 807.5 155 849 155"/>
+    <path d="M610 96 C646 96 654 47 766 46"/>
+    <path d="M685 32 C725.5 32 725.5 46 766 46"/>
+    <path d="M849 113 C887 113 887 111 925 111"/>
+    <path d="M849 64 C887 64 887 32 925 32"/>
+    <path d="M849 64 C887 64 887 73 925 73"/>
+    <path d="M925 111 C962.5 111 962.5 101 1000 101"/>
+    <path d="M925 158 C962.5 158 962.5 101 1000 101"/>
+    <path d="M925 32 C962.5 32 962.5 51 1000 51"/>
+    <path d="M925 73 C962.5 73 962.5 51 1000 51"/>
+    <path d="M925 111 C962.5 111 962.5 139 1000 139"/>
+    <path d="M925 158 C962.5 158 962.5 139 1000 139"/>
+    <path d="M925 111 C962.5 111 962.5 177 1000 177"/>
+  </g>
+  <g fill="none" stroke="#68edcf" stroke-width="3.2">
+    <path d="M610 158 C647.5 158 647.5 125 685 125"/>
+    <path d="M685 125 C725.5 125 725.5 93 766 93"/>
+    <path d="M766 93 C807.5 93 807.5 113 849 113"/>
+    <path d="M849 113 C887 113 887 158 925 158"/>
+    <path d="M925 158 C962.5 158 962.5 177 1000 177"/>
+  </g>
+  <circle cx="1000" cy="177" r="13" fill="#ffc286" opacity=".18"/>
+  <g fill="#a7c5d9" stroke="#112f44" stroke-width="2">
+    <circle id="pre" cx="542" cy="80" r="4.6"/>
+    <circle id="alg" cx="610" cy="96" r="4.6"/>
+    <circle id="ama" cx="610" cy="54" r="4.6"/>
+    <circle id="inf" cx="610" cy="158" r="6" fill="#68edcf"/>
+    <circle id="amb" cx="685" cy="32" r="4.6"/>
+    <circle id="dis" cx="685" cy="78" r="4.6"/>
+    <circle id="pro" cx="685" cy="125" r="6" fill="#68edcf"/>
+    <circle id="diu" cx="766" cy="137" r="4.6"/>
+    <circle id="eda" cx="766" cy="93" r="6" fill="#68edcf"/>
+    <circle id="syo" cx="766" cy="174" r="4.6"/>
+    <circle id="ads1" cx="849" cy="113" r="6" fill="#68edcf"/>
+    <circle id="arq" cx="849" cy="64" r="4.6"/>
+    <circle id="lia" cx="849" cy="155" r="4.6"/>
+    <circle id="pye" cx="766" cy="46" r="4.6"/>
+    <circle id="bd1" cx="925" cy="111" r="4.6"/>
+    <circle id="red" cx="925" cy="32" r="4.6"/>
+    <circle id="poo" cx="925" cy="158" r="6" fill="#68edcf"/>
+    <circle id="so" cx="925" cy="73" r="4.6"/>
+    <circle id="ads2" cx="1000" cy="101" r="4.6"/>
+    <circle id="lrc" cx="1000" cy="51" r="4.6"/>
+    <circle id="lam" cx="1000" cy="139" r="4.6"/>
+    <circle id="web" cx="1000" cy="177" r="6" fill="#ffc286"/>
+  </g>
+</svg>
